@@ -2,7 +2,7 @@
 
 Stochastic ray tracer based on [The Ray Tracer Challenge](http://raytracerchallenge.com/) book by Jamis Buck.
 
-![image](https://bucket.regexpattern.dev/raytracer/563716784-bcbd08bb-956b-422e-af20-e4dd4a74ea64.webp)
+![image](https://assets.regexpattern.dev/raytracer/README.webp)
 
 It includes most of the features present in the book. The book only gives you the unit tests that your code must pass and some math formulas (apart from the theoretical explanation of how a raytracer works of course), so the actual implementation really reflects my own style of coding. It was also my choice to add some optimizations to this project, such as multi-threaded rendering.
 
@@ -50,14 +50,14 @@ cargo run --release -- --progress
 
 ## Showcase
 
-![image](https://bucket.regexpattern.dev/raytracer/563717220-922e961f-c882-42cf-bf1d-3c683a38f61c.webp)
+![image](https://assets.regexpattern.dev/raytracer/ejemplo-1.webp)
 
-![image](https://bucket.regexpattern.dev/raytracer/563717217-9d7ba09a-d1f9-4f60-b8ef-d394feb3bd44.webp)
+![image](https://assets.regexpattern.dev/raytracer/ejemplo-2.webp)
 
-![image](https://bucket.regexpattern.dev/raytracer/563717216-a5a1cd16-3e5c-4768-b603-8d390548480c.webp)
+![image](https://assets.regexpattern.dev/raytracer/ejemplo-3.webp)
 
-![image](https://bucket.regexpattern.dev/raytracer/563717218-79357c10-1e71-4b69-898d-d57f36461dea.webp)
+![image](https://assets.regexpattern.dev/raytracer/ejemplo-4.webp)
 
-![image](https://bucket.regexpattern.dev/raytracer/563717219-8afd4b67-bd6a-4289-bde0-85f1590c014b.webp)
+![image](https://assets.regexpattern.dev/raytracer/ejemplo-5.webp)
 
 
